@@ -1,0 +1,18 @@
+{
+  "name": "cropsense-sdk",
+  "version": "1.0.0",
+  "description": "Agricultural AI SDK for Indian farmers - crop disease detection, yield prediction, weather advisory, mandi price prediction",
+  "keywords": ["agriculture", "ai", "crop", "disease", "yolo", "farmers", "india", "hindi", "yields", "weather", "mandi", "codexxa"],
+  "homepage": "https://codexxa.in/project-name-come-here",
+  "bugs": {"url": "https://github.com/Codexxa-Business-Solution/cropsense-sdk/issues", "email": "contact@codexxa.in"},
+  "license": "MIT",
+  "author": {"name": "Codexxa Business Solutions Pvt Ltd", "email": "contact@codexxa.in", "url": "https://codexxa.in"},
+  "main": "src/cropsense/__init__.py",
+  "python_requires": ">=3.10",
+  "install_requires": ["numpy>=1.26.0", "pandas>=2.1.0", "pydantic>=2.5.0", "cv2>=4.9.0", "ultralytics>=8.0.0"],
+  "extras_require": {
+    "mobile": ["tflite", "onnxruntime-mobile"],
+    "all": ["yolov9", "pytorch", "fastapi"]
+  },
+  "repository": {"type": "git", "url": "https://github.com/Codexxa-Business-Solution/cropsense-sdk"}
+}
